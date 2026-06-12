@@ -1,0 +1,4 @@
+hidapi
+customtkinter
+pystray
+Pillow
